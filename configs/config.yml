@@ -1,0 +1,11 @@
+preprocessing:
+  handle_missing: 'median'
+  outlier_threshold: 1.5
+  scale_features: True
+
+data:
+  target_column:
+  test_size: 0.2
+
+project:
+  random_seed: 42
