@@ -9,4 +9,7 @@ mamba activate air_quality_stability
 
 ```
 
-
+# 3. Commande d'execution du pipline avec les tests
+```
+python -m pytest && python -m src.main
+```
